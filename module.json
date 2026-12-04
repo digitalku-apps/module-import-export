@@ -1,0 +1,12 @@
+{
+    "name": "import-export",
+    "title": { "id": "Impor & Ekspor", "en": "Import & Export", "ar": "الاستيراد والتصدير" },
+    "description": {
+        "id": "Ekspor tabel ke Excel, CSV dan PDF; impor data dari Excel/CSV dengan template, pemetaan kolom dan pratinjau per baris",
+        "en": "Export tables to Excel, CSV and PDF; import data from Excel/CSV with a template, column mapping and per-row preview",
+        "ar": "تصدير الجداول إلى إكسل وCSV وPDF؛ استيراد البيانات من إكسل/CSV مع قالب وربط الأعمدة ومعاينة لكل صف"
+    },
+    "version": "0.1.0",
+    "requires": { "core": "^0.1" },
+    "provider": "Digitalku\\Modules\\ImportExport\\ImportExportServiceProvider"
+}
