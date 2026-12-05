@@ -66,4 +66,4 @@ Izin: `import-export.imports.create` (Admin) untuk halaman Alat → Impor & Eksp
 untuk melihat riwayat semua user. Importer bisa meminta izinnya sendiri.
 
 ## Lisensi
-AGPL-3.0-only + syarat atribusi Pasal 7(b). Lihat `LICENSE`.
+AGPL-3.0-only. Lihat `LICENSE`.
