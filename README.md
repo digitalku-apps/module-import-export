@@ -1,6 +1,6 @@
 # Module Import & Export
 
-Data import/export for Digitalku apps. Spec: `docs/spec/09-operasional.md` §10. Packages: `openspout/openspout`, `barryvdh/laravel-dompdf`.
+Data import/export for Digitalku apps. Spec: `docs/spec/09-operations.md` §10. Packages: `openspout/openspout`, `barryvdh/laravel-dompdf`.
 
 ## Export
 
